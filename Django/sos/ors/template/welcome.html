@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+{% include 'header.html'%}
+<div align="center">
+  <br><br><br><br><br><br><br><br><br><br>
+  <h1 >Welcome to Django Project</h1>
+<!--  <h3>Hi, {{ name }}</h3>-->
+  <h3>Hi, {{ request.session.name }}</h3>
+</div>
+</body>
+</html>
